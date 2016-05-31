@@ -31,7 +31,7 @@ creating an entry in etcd like so
                         "dir": "true",
                         "nodes: [
                              {
-                                 "key": "i-675f04e1",
+                                 "key": "/services/drive/i-675f04e1",
                                  "value": "ipaddress;version",
                                  "modifiedIndex": 3,
                                  "createdIndex": 3
