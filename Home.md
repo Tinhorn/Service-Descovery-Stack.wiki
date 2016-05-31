@@ -13,7 +13,7 @@ A reference to microservice: https://www.nginx.com/blog/introduction-to-microser
 * Nginx
 * Python(And a little shell script)
 
-*Placeholder for picture*
+![Service Registry Instance pic](https://github.com/Tinhorn/Service-Descovery-Stack/blob/master/Service%20Registry%20Instance.png)
 
 ## Etcd
 etcd is a distributed, consistent key-value store for shared configuration and service discovery, with a focus on being:
