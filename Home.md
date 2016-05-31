@@ -15,6 +15,8 @@ A reference to microservice: https://www.nginx.com/blog/introduction-to-microser
 
 ![Service Registry Instance pic](https://github.com/Tinhorn/Service-Descovery-Stack/blob/master/Service%20Registry%20Instance.png)
 
+
+
 ## Etcd
 etcd is a distributed, consistent key-value store for shared configuration and service discovery, with a focus on being:
 * Simple: well-defined, user-facing API (gRPC)
@@ -47,3 +49,7 @@ Appropiately called EnginXLink(**E**tcd **nginX**Link), the python script is wha
 It will poll etcd using its watch api and will update nginx config with any changes
 
 [More](https://github.com/Tinhorn/Service-Descovery-Stack/wiki/Python-Script)
+
+
+# AWS Architecture
+![Micro Service Plan](https://github.com/Tinhorn/Service-Descovery-Stack/blob/master/Wiki/Micro%20Service%20Plan.png)
