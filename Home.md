@@ -23,6 +23,7 @@ etcd is a distributed, consistent key-value store for shared configuration and s
 * Reliable: properly distributed using Raft
 [src](https://coreos.com/etcd/docs/latest/)
 
+
 This will be the registry for our services. Our services will ping etcd to store the services they provide and their ip and version
 ie
 ```json
@@ -30,13 +31,19 @@ service: {
     "hostname": "ip;version"
 }
 ```
+
+[More](https://github.com/Tinhorn/Service-Descovery-Stack/wiki/Etcd)
+
 ## Nginx
 nginx [engine x] is an HTTP and reverse proxy server, a mail proxy server, and a generic TCP/UDP proxy server, originally written by Igor Sysoev. [src](http://nginx.org/en/)
 
 Nginx will take the values from etcd and route calls to the hostname to the ip adress
+
+[More](https://github.com/Tinhorn/Service-Descovery-Stack/wiki/Nginx)
 
 ## Python Script
 Appropiately called EnginXLink(**E**tcd **nginX**Link), the python script is what is linking both nginx and etcd
 
 It will poll etcd using its watch api and will update nginx config with any changes
 
+[More](https://github.com/Tinhorn/Service-Descovery-Stack/wiki/Python-Script)
