@@ -54,4 +54,4 @@ It will poll etcd using its watch api and will update nginx config with any chan
 # AWS Architecture
 ![Micro Service Plan](https://github.com/Tinhorn/Service-Descovery-Stack/blob/master/Wiki/Micro%20Service%20Plan.png)
 
-To be continued...
+**To be continued...**
