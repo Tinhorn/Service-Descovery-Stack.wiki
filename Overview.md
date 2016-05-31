@@ -1,0 +1,42 @@
+This wiki will detail how i plan to implement a service discovery stack using nginx,etcd, and a general client that will be implemented in python (can be implemented using any language).
+
+I am planing to go the self-registry route
+
+This service discovery stack will be used for the micro services I am planning to build in the near future.
+
+Although i know about Netflix’s Eureka, and  Consul e.t.c, i really like to explore the possibility of my stack and the control and flexibility it gives me 
+
+A reference to microservice: https://www.nginx.com/blog/introduction-to-microservices/
+
+# The pieces
+* Etcd
+* Nginx
+* Python(And a little shell script)
+
+*Placeholder for picture*
+
+## Etcd
+etcd is a distributed, consistent key-value store for shared configuration and service discovery, with a focus on being:
+* Simple: well-defined, user-facing API (gRPC)
+* Secure: optional SSL client cert authentication
+* Fast: benchmarked 1000s of writes/s per instance
+* Reliable: properly distributed using Raft
+[src](https://coreos.com/etcd/docs/latest/)
+
+This will be the registry for our services. Our services will ping etcd to store the services they provide and their ip and version
+ie
+```json
+service: {
+    hostname: ip;verson
+}
+```
+## Nginx
+nginx [engine x] is an HTTP and reverse proxy server, a mail proxy server, and a generic TCP/UDP proxy server, originally written by Igor Sysoev. [src](http://nginx.org/en/)
+
+Nginx will take the values from etcd and route calls to the hostname to the ip adress
+
+## Python Script
+Appropiately called EnginXLink(**E**tcd **nginX**Link), the python script is what is linking both nginx and etcd
+
+It will poll etcd using its watch api and will update nginx config with any changes
+
