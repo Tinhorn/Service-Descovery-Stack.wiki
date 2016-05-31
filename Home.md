@@ -1,4 +1,4 @@
-This wiki will detail how i plan to implement a service discovery stack using nginx,etcd, and a general client that will be implemented in python (can be implemented using any language).
+This wiki will detail how i plan to implement a service discovery stack specifically for aws using nginx,etcd, and a general client that will be implemented in python (can be implemented using any language).
 
 I am planing to go the self-registry route
 
