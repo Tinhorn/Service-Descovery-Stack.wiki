@@ -27,7 +27,7 @@ This will be the registry for our services. Our services will ping etcd to store
 ie
 ```json
 service: {
-    hostname: ip;verson
+    "hostname": "ip;version"
 }
 ```
 ## Nginx
