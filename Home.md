@@ -13,7 +13,7 @@ A reference to microservice: https://www.nginx.com/blog/introduction-to-microser
 * Nginx
 * Python(And a little shell script)
 
-![Service Registry Instance pic](https://github.com/Tinhorn/Service-Descovery-Stack/blob/master/Service%20Registry%20Instance.png)
+![Service Registry Instance pic](https://github.com/Tinhorn/Service-Descovery-Stack/blob/master/Wiki/Service%20Registry%20Instance.png)
 
 
 
@@ -52,6 +52,6 @@ It will poll etcd using its watch api and will update nginx config with any chan
 
 
 # AWS Architecture
-![Micro Service Plan](https://github.com/Tinhorn/Service-Descovery-Stack/blob/master/Wiki/Micro%20Service%20Plan.png)
+![Micro Service Plan](https://github.com/Tinhorn/Service-Descovery-Stack/raw/master/Wiki/Micro%20Service%20Plan.png)
 
 **To be continued...**
